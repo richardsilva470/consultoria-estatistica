@@ -59,41 +59,6 @@
     "text": "About this site"
   },
   {
-    "objectID": "dis_consultoria.html",
-    "href": "dis_consultoria.html",
-    "title": "Disciplinas",
-    "section": "",
-    "text": "📊 Informações✏️ Materiais/ListasExercícios\n\n\nCódigo: GRAD.00683| Créditos: 4 | Carga Horária: 60h\nHorário: Seg (18:00-20:00) | Qua (20:00-22:00)\nSala: Seg (A-112p - CCT - Bloco A) e Qua (C-205p - CCT - Bloco C)\n\n\n\n\n\nApresentação do curso\nIntrodução ao Github\nIntrodução ao Python\nEntendimento de Necessidades\n\n\n\n\n\nTutorial VS Code\nTemplate Entrevista\nTemplate Briefing"
-  },
-  {
-    "objectID": "dis_consultoria.html#consultoria-estatística-2026.1---noite",
-    "href": "dis_consultoria.html#consultoria-estatística-2026.1---noite",
-    "title": "Disciplinas",
-    "section": "",
-    "text": "📊 Informações✏️ Materiais/ListasExercícios\n\n\nCódigo: GRAD.00683| Créditos: 4 | Carga Horária: 60h\nHorário: Seg (18:00-20:00) | Qua (20:00-22:00)\nSala: Seg (A-112p - CCT - Bloco A) e Qua (C-205p - CCT - Bloco C)\n\n\n\n\n\nApresentação do curso\nIntrodução ao Github\nIntrodução ao Python\nEntendimento de Necessidades\n\n\n\n\n\nTutorial VS Code\nTemplate Entrevista\nTemplate Briefing"
-  },
-  {
-    "objectID": "pagina_inicial.html",
-    "href": "pagina_inicial.html",
-    "title": "Richard Matheus A. da Silva",
-    "section": "",
-    "text": "Meu nome é Richard e sou estudante de Estatística, com grande interesse em análise de dados, programação e tecnologia.\nAtualmente, realizo estágio no IDEIA, atuando na área de pesquisa eleitoral. Durante essa experiência, venho desenvolvendo habilidades práticas com organização de dados, elaboração de relatórios e automação de processos.\nTenho interesse especial em áreas como estatística aplicada, análise multivariada, inteligência artificial e programação em Python. Também gosto de explorar ferramentas tecnológicas para transformar dados em soluções úteis e mais eficientes.\nAlém da área acadêmica, busco constantemente aprender novas habilidades, principalmente relacionadas à tecnologia, ciência de dados e desenvolvimento de projetos práticos. Atualmente, também tenho interesse em criar aplicações utilizando Streamlit para apresentar soluções interativas e facilitar a visualização de informações.\nSou uma pessoa curiosa, dedicada e focada em evolução constante, sempre procurando unir conhecimento teórico com aplicações práticas que possam gerar impacto positivo.\n\n\n\nSéries Temporais Machine Learning Ciência de Dados\n\n\n\n\n\n\nTécnico em Administração\nSENAI | 2023\n\n\nFormando em Estatística\nUEPB | 2026\n\n\n\n\n\n\n\nPython - Intermediário\n\n\nR - Intermediário"
-  },
-  {
-    "objectID": "pagina_inicial.html#sobre-mim",
-    "href": "pagina_inicial.html#sobre-mim",
-    "title": "Richard Matheus A. da Silva",
-    "section": "",
-    "text": "Meu nome é Richard e sou estudante de Estatística, com grande interesse em análise de dados, programação e tecnologia.\nAtualmente, realizo estágio no IDEIA, atuando na área de pesquisa eleitoral. Durante essa experiência, venho desenvolvendo habilidades práticas com organização de dados, elaboração de relatórios e automação de processos.\nTenho interesse especial em áreas como estatística aplicada, análise multivariada, inteligência artificial e programação em Python. Também gosto de explorar ferramentas tecnológicas para transformar dados em soluções úteis e mais eficientes.\nAlém da área acadêmica, busco constantemente aprender novas habilidades, principalmente relacionadas à tecnologia, ciência de dados e desenvolvimento de projetos práticos. Atualmente, também tenho interesse em criar aplicações utilizando Streamlit para apresentar soluções interativas e facilitar a visualização de informações.\nSou uma pessoa curiosa, dedicada e focada em evolução constante, sempre procurando unir conhecimento teórico com aplicações práticas que possam gerar impacto positivo.\n\n\n\nSéries Temporais Machine Learning Ciência de Dados\n\n\n\n\n\n\nTécnico em Administração\nSENAI | 2023\n\n\nFormando em Estatística\nUEPB | 2026\n\n\n\n\n\n\n\nPython - Intermediário\n\n\nR - Intermediário"
-  },
-  {
-    "objectID": "projeto1.html",
-    "href": "projeto1.html",
-    "title": "Projetos de Pesquisa",
-    "section": "",
-    "text": "📊 Detecção de Discurso Abusivo com Transformer\nFinanciador: CNPq – PIBIC\nPeríodo: 2025–2026\nCoordenação: Prof. Dr. Silvio Fernando Alves Xavier Junior\nObjetivo\nIndentificar e classificar discursos abusivos em textos utilizando técnicas avançadas de processamento de linguagem natural, como modelos Transformer (BERT), regressão logística e redes neurais recorrentes (LSTM).\nEquipe - Prof. Dr. Silvio Fernando Alves Xavier Junior\n- Richard Matheus A. da Silva (Bolsista)"
-  },
-  {
     "objectID": "Certificados.html",
     "href": "Certificados.html",
     "title": "Certificações & Cursos",
@@ -113,5 +78,40 @@
     "title": "Certificações & Cursos",
     "section": "📚 Áreas de Aprendizado",
     "text": "📚 Áreas de Aprendizado\n\nPython - Do básico a aplicações avançadas de IA\nData Science - Análise de dados e machine learning\nInteligência Artificial - Modelos explicáveis e interpretáveis\nProgramação Aplicada - Soluções práticas e eficientes"
+  },
+  {
+    "objectID": "dis_consultoria.html",
+    "href": "dis_consultoria.html",
+    "title": "Disciplinas",
+    "section": "",
+    "text": "📊 Informações✏️ Materiais/ListasExercícios\n\n\nCódigo: GRAD.00683| Créditos: 4 | Carga Horária: 60h\nHorário: Seg (18:00-20:00) | Qua (20:00-22:00)\nSala: Seg (A-112p - CCT - Bloco A) e Qua (C-205p - CCT - Bloco C)\n\n\n\n\n\nApresentação do curso\nIntrodução ao Github\nIntrodução ao Python\nEntendimento de Necessidades\n\n\n\n\n\nTutorial VS Code\nTemplate Entrevista\nTemplate Briefing"
+  },
+  {
+    "objectID": "dis_consultoria.html#consultoria-estatística-2026.1---noite",
+    "href": "dis_consultoria.html#consultoria-estatística-2026.1---noite",
+    "title": "Disciplinas",
+    "section": "",
+    "text": "📊 Informações✏️ Materiais/ListasExercícios\n\n\nCódigo: GRAD.00683| Créditos: 4 | Carga Horária: 60h\nHorário: Seg (18:00-20:00) | Qua (20:00-22:00)\nSala: Seg (A-112p - CCT - Bloco A) e Qua (C-205p - CCT - Bloco C)\n\n\n\n\n\nApresentação do curso\nIntrodução ao Github\nIntrodução ao Python\nEntendimento de Necessidades\n\n\n\n\n\nTutorial VS Code\nTemplate Entrevista\nTemplate Briefing"
+  },
+  {
+    "objectID": "pagina_inicial.html",
+    "href": "pagina_inicial.html",
+    "title": "Richard Matheus A. da Silva",
+    "section": "",
+    "text": "Meu nome é Richard e sou estudante de Estatística, com grande interesse em análise de dados, programação e tecnologia.\nAtualmente, realizo estágio no IDEIA, atuando na área de pesquisa eleitoral. Durante essa experiência, venho desenvolvendo habilidades práticas com organização de dados, elaboração de relatórios e automação de processos.\nTenho interesse especial em áreas como estatística aplicada, análise multivariada, inteligência artificial e programação em Python. Também gosto de explorar ferramentas tecnológicas para transformar dados em soluções úteis e mais eficientes.\nAlém da área acadêmica, busco constantemente aprender novas habilidades, principalmente relacionadas à tecnologia, ciência de dados e desenvolvimento de projetos práticos. Atualmente, também tenho interesse em criar aplicações utilizando Streamlit para apresentar soluções interativas e facilitar a visualização de informações.\nSou uma pessoa curiosa, dedicada e focada em evolução constante, sempre procurando unir conhecimento teórico com aplicações práticas que possam gerar impacto positivo.\n\n\n\nSéries Temporais Machine Learning Ciência de Dados\n\n\n\n\n\n\n2023\n\n\nSENAI\n\n\n\n2026\n\n\nUEPB\n\n\n\n\n\n\n\n\n\nPythonIntermediário\n\n\n\n\n\n\n\n\nRIntermediário\n\n\n\n\n\n\n\n\n\n\n\n\n2026Detecção de Discurso Abusivo em Português usando Modelos de Linguagem\n\n\n2026Estatícast\n\n\n2025PAINEL SAUDE DASH"
+  },
+  {
+    "objectID": "pagina_inicial.html#sobre-mim",
+    "href": "pagina_inicial.html#sobre-mim",
+    "title": "Richard Matheus A. da Silva",
+    "section": "",
+    "text": "Meu nome é Richard e sou estudante de Estatística, com grande interesse em análise de dados, programação e tecnologia.\nAtualmente, realizo estágio no IDEIA, atuando na área de pesquisa eleitoral. Durante essa experiência, venho desenvolvendo habilidades práticas com organização de dados, elaboração de relatórios e automação de processos.\nTenho interesse especial em áreas como estatística aplicada, análise multivariada, inteligência artificial e programação em Python. Também gosto de explorar ferramentas tecnológicas para transformar dados em soluções úteis e mais eficientes.\nAlém da área acadêmica, busco constantemente aprender novas habilidades, principalmente relacionadas à tecnologia, ciência de dados e desenvolvimento de projetos práticos. Atualmente, também tenho interesse em criar aplicações utilizando Streamlit para apresentar soluções interativas e facilitar a visualização de informações.\nSou uma pessoa curiosa, dedicada e focada em evolução constante, sempre procurando unir conhecimento teórico com aplicações práticas que possam gerar impacto positivo.\n\n\n\nSéries Temporais Machine Learning Ciência de Dados\n\n\n\n\n\n\n2023\n\n\nSENAI\n\n\n\n2026\n\n\nUEPB\n\n\n\n\n\n\n\n\n\nPythonIntermediário\n\n\n\n\n\n\n\n\nRIntermediário\n\n\n\n\n\n\n\n\n\n\n\n\n2026Detecção de Discurso Abusivo em Português usando Modelos de Linguagem\n\n\n2026Estatícast\n\n\n2025PAINEL SAUDE DASH"
+  },
+  {
+    "objectID": "projeto1.html",
+    "href": "projeto1.html",
+    "title": "Projetos de Pesquisa",
+    "section": "",
+    "text": "📊 Detecção de Discurso Abusivo com Transformer\nFinanciador: CNPq – PIBIC\nPeríodo: 2025–2026\nCoordenação: Prof. Dr. Silvio Fernando Alves Xavier Junior\nObjetivo\nIndentificar e classificar discursos abusivos em textos utilizando técnicas avançadas de processamento de linguagem natural, como modelos Transformer (BERT), regressão logística e redes neurais recorrentes (LSTM).\nEquipe - Prof. Dr. Silvio Fernando Alves Xavier Junior\n- Richard Matheus A. da Silva (Bolsista)"
   }
 ]

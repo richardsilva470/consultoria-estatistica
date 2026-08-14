@@ -25,9 +25,9 @@ website:
       
     right:
       - icon: github
-        href: https://github.com/seu-usuario
+        href: https://github.com/richardsilva470
       - icon: linkedin
-        href: https://www.linkedin.com/in/seu-usuario/
+        href: https://www.linkedin.com/in/richard-m-silva/
 
   sidebar:
     style: "docked"

@@ -46,20 +46,52 @@ $headings-font-family: $font-family-sans-serif !default;
 }
 
 
-.quarto-about-broadside img {
-  border-radius: 50%;
-  width: 180px;
-  height: 180px;
-  object-fit: cover;
+// Perfil / cabeçalho "Sobre mim"
+.about-image {
+  box-shadow: 0 10px 30px rgba(38, 70, 83, 0.18);
+  border: 5px solid #ffffff;
 }
 
-
-.about-image img {
-  border-radius: 50%;
-  width: 180px;
-  height: 180px;
-  object-fit: cover;
+.about-entity .title {
+  margin-top: 1rem;
+  font-size: 1.6rem;
 }
+
+.quarto-title-block .subtitle.lead {
+  color: $primary;
+  font-weight: 600;
+  font-size: 1.15rem;
+  margin-top: 0.25rem;
+}
+
+.about-link {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 999px;
+  padding: 0.5rem 1.1rem !important;
+  margin-bottom: 0.6rem;
+  transition: all 0.2s ease;
+}
+
+.about-link:hover {
+  background: $primary;
+  border-color: $primary;
+  color: #fff !important;
+  transform: translateY(-2px);
+}
+
+#quarto-document-content h3 {
+  margin-top: 2.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid rgba($primary, 0.25);
+  font-weight: 600;
+}
+
+#sobre-mim > p:first-of-type {
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
 
 // Certificados
 .certificates-container {

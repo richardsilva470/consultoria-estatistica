@@ -1,9 +1,10 @@
 ---
 title: "Richard Matheus A. da Silva"
 subtitle: "Pesquisador | Cientista de Dados"
-image: figuras/eu.png
+image: figuras/RA.png
 about:
-  template: broadside
+  template: trestles
+  image-shape: round
   links:
     - icon: linkedin
       text: Linkedin
@@ -13,10 +14,10 @@ about:
       href: https://github.com/richardsilva470
     - icon: envelope
       text: Email
-      href: richardavelino3@gmail.com
+      href: mailto:richardavelino003@gmail.com
     - icon: whatsapp #Testar depois isso
       text: Whatsapp #Testar depois isso
-      href: https://wa.me/55839863985 #Testar depois isso
+      href: https://wa.me/5583986593985 #Testar depois isso
 format:
   html:
     css: styles.css
@@ -46,60 +47,46 @@ Sou uma pessoa curiosa, dedicada e focada em evolução constante, sempre procur
 
 ### Formação
 
-::: {.grid}
+::: {.education-grid}
 
-::: {.g-col-4}
-**Técnico em Administração**  
-SENAI | 2023
+::: {.education-card}
+<span class="edu-year">2023</span>
+
+#### Técnico em Administração
+SENAI
 :::
 
-::: {.g-col-4}
-**Formando em Estatística**  
-UEPB | 2026
+::: {.education-card}
+<span class="edu-year">2026</span>
+
+#### Formando em Estatística
+UEPB
 :::
 
 :::
 
-### linguagens de Programação
-::: {.info-banner}
+### Linguagens de Programação
 
-::: {.g-col-4}
-**Python** - Intermediário
+::: {.skills-grid}
+
+::: {.skill-item}
+<div class="skill-label"><span class="skill-name">Python</span><span class="skill-level-text">Intermediário</span></div>
+<div class="skill-track"><div class="skill-fill" style="width: 66%;"></div></div>
 :::
 
-::: {.g-col-4}
-**R** - Intermediário
+::: {.skill-item}
+<div class="skill-label"><span class="skill-name">R</span><span class="skill-level-text">Intermediário</span></div>
+<div class="skill-track"><div class="skill-fill" style="width: 66%;"></div></div>
 :::
 
 :::
 
 ### Destaques Recentes
 
-```{r}
-#| echo: false
-#| warning: false
-#| message: false
-library(DT)
-library(dplyr)
-
-# Dados das publicações recentes (você pode carregar de um CSV)
-publicacoes_recentes <- data.frame(
-  Ano = c(2026,2026,2025),
-  Titulo = c(
-    "Detecção de Discurso Abusivo em Português usando Modelos de Linguagem",
-    "Estatícast",
-    "PAINEL SAUDE DASH"
-  ))
-
-DT::datatable(
-  publicacoes_recentes,
-  options = list(
-    pageLength = 5,
-    dom = 't',
-    columnDefs = list(list(className = 'dt-center', targets = c(0, 1)))
-  ),
-  rownames = FALSE
-)
-```
+::: {.highlights-list}
+<div class="highlight-item"><span class="highlight-year">2026</span><span class="highlight-title">Detecção de Discurso Abusivo em Português usando Modelos de Linguagem</span></div>
+<div class="highlight-item"><span class="highlight-year">2026</span><span class="highlight-title">Estatícast</span></div>
+<div class="highlight-item"><span class="highlight-year">2025</span><span class="highlight-title">PAINEL SAUDE DASH</span></div>
+:::
 
 ---
