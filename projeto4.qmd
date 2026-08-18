@@ -1,0 +1,22 @@
+---
+title: "Projetos de Tecnologia"
+format:
+  html:
+    css: styles.css
+---
+
+::: {.project}
+
+### 📊 Análise de Sobrevivência em Estudo de Cancer de Pulmão
+**Período:** 2026  
+
+**Objetivo**  
+Analise de sobrevivencia  para um estudo de dados de cancer de pulmão, utilizando modelos Kaplan-Meier, Weibull, Exponencial e log-logistic para identificar fatores que influenciam a sobrevivência dos pacientes. O estudo visa fornecer insights valiosos para a tomada de decisões clínicas e o desenvolvimento de estratégias de tratamento mais eficazes. Foi utilizado  o modelo de Kaplan-Meier para estimar a função de sobrevivência ao longo do tempo. Além disso, foi utilizado o modelo paramétrico Weibull para modelar a distribuição da sobrevivência dos pacientes.
+
+**Equipe**
+- Richard Matheus A. da Silva
+
+
+
+:::
+

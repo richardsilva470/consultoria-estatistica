@@ -11,7 +11,7 @@
     "href": "projects.html",
     "title": "Projetos de Pesquisa",
     "section": "",
-    "text": "CNPq – PIBIC (2025–2026)\nModelos para detecção de discurso de ódio em textos utilizando modelo BERT, Logistic Regression e Deep Learning - LSTM.\n\n\n\nCNPq – Projeto de extenção (2025–2026)\nPodcast de divulgação científica sobre estatística, ciência de dados e tecnologia, com entrevistas, análises e discussões sobre temas atuais.",
+    "text": "CNPq – Projeto de extenção (2025–2026)\nPodcast de divulgação científica sobre estatística, ciência de dados e tecnologia, com entrevistas, análises e discussões sobre temas atuais.\n\n\n\nDisciplina de consultoria estatística (2026)\nModelos para detecção de churns de clientes em empresas de telecomunicações utilizando modelo logístico e API para front-end.\n\n\n\nDisciplina de análise de sobrevivência (2026)\nModelos para análise de sobrevivência em estudo de dados de cancer de pulmão.",
     "crumbs": [
       "Início",
       "Pesquisa",
@@ -23,7 +23,7 @@
     "href": "projects.html#projetos-em-andamento",
     "title": "Projetos de Pesquisa",
     "section": "",
-    "text": "CNPq – PIBIC (2025–2026)\nModelos para detecção de discurso de ódio em textos utilizando modelo BERT, Logistic Regression e Deep Learning - LSTM.\n\n\n\nCNPq – Projeto de extenção (2025–2026)\nPodcast de divulgação científica sobre estatística, ciência de dados e tecnologia, com entrevistas, análises e discussões sobre temas atuais.",
+    "text": "CNPq – Projeto de extenção (2025–2026)\nPodcast de divulgação científica sobre estatística, ciência de dados e tecnologia, com entrevistas, análises e discussões sobre temas atuais.\n\n\n\nDisciplina de consultoria estatística (2026)\nModelos para detecção de churns de clientes em empresas de telecomunicações utilizando modelo logístico e API para front-end.\n\n\n\nDisciplina de análise de sobrevivência (2026)\nModelos para análise de sobrevivência em estudo de dados de cancer de pulmão.",
     "crumbs": [
       "Início",
       "Pesquisa",
@@ -113,5 +113,31 @@
     "title": "Projetos de Pesquisa",
     "section": "",
     "text": "📊 Detecção de Discurso Abusivo com Transformer\nFinanciador: CNPq – PIBIC\nPeríodo: 2025–2026\nCoordenação: Prof. Dr. Silvio Fernando Alves Xavier Junior\nObjetivo\nIndentificar e classificar discursos abusivos em textos utilizando técnicas avançadas de processamento de linguagem natural, como modelos Transformer (BERT), regressão logística e redes neurais recorrentes (LSTM).\nEquipe - Prof. Dr. Silvio Fernando Alves Xavier Junior\n- Richard Matheus A. da Silva (Bolsista)"
+  },
+  {
+    "objectID": "projects.html#projetos-em-concluidos",
+    "href": "projects.html#projetos-em-concluidos",
+    "title": "Projetos de Pesquisa",
+    "section": "Projetos em Concluidos",
+    "text": "Projetos em Concluidos\n\n\n📊 Detecção de Discurso Abusivo com Transformer\nCNPq – PIBIC (2025–2026)\nModelos para detecção de discurso de ódio em textos utilizando modelo BERT, Logistic Regression e Deep Learning - LSTM.",
+    "crumbs": [
+      "Início",
+      "Pesquisa",
+      "Projetos de Pesquisa"
+    ]
+  },
+  {
+    "objectID": "projeto3.html",
+    "href": "projeto3.html",
+    "title": "Projetos de Tecnologia",
+    "section": "",
+    "text": "📊 Detecção de Discurso Abusivo com Transformer\nPeríodo: 2026\nObjetivo\nIndentificar e classificar possiveis churns de clientes em empresas de telecomunicações, utilizando modelos de aprendizado de máquina e técnicas de processamento de linguagem natural (NLP). Foi desenvolvido um modelo de classificação de churn utilizando o modelo logistico e desenvolvido uma API para disponibilizar o modelo para uso em tempo real.\nEquipe - Richard Matheus A. da Silva\n\nTulio\nEloisa\nlink para o projeto:"
+  },
+  {
+    "objectID": "projeto4.html",
+    "href": "projeto4.html",
+    "title": "Projetos de Tecnologia",
+    "section": "",
+    "text": "📊 Análise de Sobrevivência em Estudo de Cancer de Pulmão\nPeríodo: 2026\nObjetivo\nAnalise de sobrevivencia para um estudo de dados de cancer de pulmão, utilizando modelos Kaplan-Meier, Weibull, Exponencial e log-logistic para identificar fatores que influenciam a sobrevivência dos pacientes. O estudo visa fornecer insights valiosos para a tomada de decisões clínicas e o desenvolvimento de estratégias de tratamento mais eficazes. Foi utilizado o modelo de Kaplan-Meier para estimar a função de sobrevivência ao longo do tempo. Além disso, foi utilizado o modelo paramétrico Weibull para modelar a distribuição da sobrevivência dos pacientes.\nEquipe - Richard Matheus A. da Silva"
   }
 ]

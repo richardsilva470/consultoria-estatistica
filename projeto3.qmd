@@ -1,0 +1,30 @@
+---
+title: "Projetos de Tecnologia"
+format:
+  html:
+    css: styles.css
+---
+
+::: {.project}
+
+### 📊 Detecção de Discurso Abusivo com Transformer
+**Período:** 2026  
+
+**Objetivo**  
+Indentificar e classificar possiveis churns de clientes em empresas de telecomunicações, utilizando modelos de aprendizado de máquina e técnicas de processamento de linguagem natural (NLP). Foi desenvolvido um modelo de classificação de churn utilizando o modelo logistico e desenvolvido uma API para disponibilizar o modelo para uso em tempo real.
+
+
+**Equipe**
+- Richard Matheus A. da Silva
+
+- Tulio
+
+- Eloisa
+
+
+
+
+- [link para o projeto:](https://consultoriaestatistica-ey847kqtjbj3dmqmv6kesc.streamlit.app){target="_blank"}
+
+:::
+

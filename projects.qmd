@@ -8,6 +8,32 @@ format:
 
 ## Projetos em Andamento
 
+
+::: {.project-grid}
+
+::: {.project-card onclick="window.location='projeto2.html'"}
+### 📊 Estatícast
+**CNPq – Projeto de extenção** (2025–2026)  
+Podcast de divulgação científica sobre estatística, ciência de dados e tecnologia, com entrevistas, análises e discussões sobre temas atuais.
+:::
+
+::: {.project-card onclick="window.location='projeto3.html'"}
+### 📊 Detecção de churns de clientes em empresas de telecomunicações
+**Disciplina de consultoria estatística** (2026)  
+Modelos para detecção de churns de clientes em empresas de telecomunicações utilizando modelo logístico e API para front-end.
+:::
+
+::: {.project-card onclick="window.location='projeto4.html'"}
+### 📊 Análise de Sobrevivência em Estudo de Cancer de Pulmão
+**Disciplina de análise de sobrevivência** (2026)  
+Modelos para análise de sobrevivência em estudo de dados de cancer de pulmão.
+:::
+
+
+:::
+
+## Projetos em Concluidos 
+
 ::: {.project-grid}
 
 ::: {.project-card onclick="window.location='projeto1.html'"}
@@ -16,12 +42,5 @@ format:
 Modelos para detecção de discurso de ódio em textos utilizando modelo BERT, Logistic Regression e Deep Learning - LSTM.
 :::
 
-::: {.project-card onclick="window.location='projeto2.html'"}
-### 📊 Estatícast
-**CNPq – Projeto de extenção** (2025–2026)  
-Podcast de divulgação científica sobre estatística, ciência de dados e tecnologia, com entrevistas, análises e discussões sobre temas atuais.
-:::
 
 :::
-
-
