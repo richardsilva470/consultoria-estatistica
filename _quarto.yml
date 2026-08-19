@@ -5,6 +5,7 @@ project:
 website:
   title: "Consultoria Estatistica"
   description: "Site da disciplina de consultoria 2026"
+  favicon: figuras/favicon.ico
   
   navbar:
     background: primary
@@ -49,7 +50,4 @@ format:
     toc: true
     code-fold: true
     code-tools: true
-
-
-
 
